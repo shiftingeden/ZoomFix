@@ -13,20 +13,58 @@
 </head>
 <body>
 <h1>ZoomFix — Privacy Policy</h1>
-<p class="updated">Last updated: July 30, 2026</p>
+<p class="updated">Last updated: August 30, 2026</p>
 <p>The short version: <strong>we collect nothing, transmit nothing, and see nothing.</strong></p>
 <h2>Your photos</h2>
 <p>All AI enhancement runs entirely on your device using Apple's Core ML.
 ZoomFix makes no network connections. Photos you capture or pick are
-processed on your phone and saved to your photo library only when you tap
-Save. They are never uploaded, analyzed remotely, or shared.</p>
+processed on your phone and written to storage only when you tap Save
+&mdash; to your photo library, or to your Private Library if you have turned
+that on. They are never uploaded, analyzed remotely, or shared.</p>
+<p>If you turn on ProRAW capture, ZoomFix records Apple ProRAW sensor data
+instead of a finished photo and develops it on your device with Core Image
+before enhancing it. This changes only how the picture is processed, not
+where: the RAW data is held in memory, never written to a shared location,
+and never leaves your phone.</p>
 <h2>What we collect</h2>
 <p>Nothing. No accounts, no analytics, no advertising, no tracking, no
 third-party SDKs.</p>
 <h2>Camera and photo access</h2>
-<p>Camera access is used only to take the pictures you ask for. Photo
-library access is add-only (saving your enhanced images) plus the photos
-you explicitly pick. ZoomFix never browses your library on its own.</p>
+<p>Camera access is used only to take the pictures you ask for. ZoomFix
+never browses your photo library on its own, and it never asks for full
+library access.</p>
+<p>Photo library access is add-only &mdash; enough to save an image when you
+tap Save or Export, and nothing more. When you pick a photo to fix, or
+import photos into your Private Library, iOS shows you its own picker,
+which runs outside ZoomFix; the app receives only the specific images you
+chose and no permission prompt is needed. Importing <em>copies</em> those
+photos into the Private Library: your originals stay in Apple Photos, and
+ZoomFix never deletes, moves, or modifies anything in your library.</p>
+<h2>Private Library (Pro)</h2>
+<p>With &ldquo;Save photos privately&rdquo; turned on, photos and videos you
+save are written inside ZoomFix&rsquo;s own app container instead of your
+system photo library. Files there are encrypted at rest by iOS Data
+Protection, which ties the encryption key to your device passcode. Because
+they are never added to Apple Photos, they are not indexed by Photos, not
+available to Apple Intelligence or Visual Look Up, and not readable by any
+other app on your device. The before/after card for a saved photo is kept
+there alongside it, so &ldquo;Share Comparison&rdquo; still works later; it
+is deleted with the photo.</p>
+<p>Two limits we want to be plain about. First, Data Protection is only as
+strong as your device passcode &mdash; if no passcode is set, iOS cannot
+meaningfully encrypt the files. Second, this library lives inside the app:
+deleting ZoomFix deletes it too. You can copy any item out at any time with
+Export to Photos or Share, and you can choose whether the library is
+included in your iCloud device backup (it is excluded by default, so no
+copy leaves your phone).</p>
+<p>You can optionally require Face ID, Touch ID, or your passcode before the
+Private tab will open. ZoomFix never receives your biometric data; iOS only
+tells the app whether authentication succeeded.</p>
+<h2>Support email</h2>
+<p>If you write to us from Settings, the message is pre-filled with your
+ZoomFix version, iOS version, and device model so we can reproduce bugs. No
+photos, identifiers, or personal data are attached, and nothing is sent
+until you tap Send in your own mail app.</p>
 <h2>Purchases</h2>
 <p>ZoomFix Pro is a one-time purchase handled entirely by Apple. We receive
 no personal information from the transaction.</p>
